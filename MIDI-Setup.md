@@ -6,7 +6,7 @@ Once installed, you will first need to setup a virtual MIDI port `cardio-crumble
 
 Follow the guide [here](https://medium.com/@keybaudio/virtual-midi-devices-on-macos-a45cdbdffdaf) to do so.
 
-Once the setup is done, your new hub should appear in the list of devices `cardio-crumble list_devices` should return.
+Once the setup is done, your new hub should appear in the list of devices `cardio-crumble list_devices` returns.
 
 ```shell
 $ dune exec bin/main.exe list_devices
