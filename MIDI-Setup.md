@@ -1,3 +1,22 @@
+If you want to use `cardio-crumble` and don't have a hardware MIDI device at hand, you can set up a software MIDI device on your machine.
+
+# Linux
+
+On Linux for sure -it should also work on other platforms-, you can use the real-time software synthesizer `fluidsynth`. It should be available via your package manager, e.g., `apt install fluidsynth`. Once it's installed, you can start it by running `fluidsynth`. You can then run `cardio-crumble list_devices` in a different terminal to make sure your newly created virtual port appears:
+```
+$ dune exec bin/main.exe list_devices
+...
+device 2
+      name: Synth input port (91651:0)
+ interface: ALSA
+     input: false
+    output: true
+```
+If that's the case, you can go ahead and use `cardio-crumble` with the newly created `device-id`, in this example `device-id=2`.
+
+
+Notice that possibly some warnings will show up running `fluidsynth`. That's ok. `cardio-crumble` tends to work just fine with a warnings emitting `fluidsynth` instance in the background :smiley:
+
 # MacOS
 
 A simple MIDI setup on MacOS is to use the freely available [GarageBand](https://www.apple.com/mac/garageband/) program.
